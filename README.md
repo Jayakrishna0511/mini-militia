@@ -29,7 +29,7 @@ Kills and deaths are tracked in real-time with a live scoreboard.
 
 ### 1️⃣ Clone the repo
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Jayakrishna0511/mini-militia.git
 cd mini-militia
 npm install for both frontend and backend
 
