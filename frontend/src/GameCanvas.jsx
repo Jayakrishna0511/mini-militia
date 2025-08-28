@@ -1,7 +1,8 @@
 import React, { useRef, useEffect, useState } from "react";
 import { io } from "socket.io-client";
 
-const socket = io("http://localhost:4000");
+const socket = io("https://mini-militia.onrender.com");
+// const socket = io("http://localhost:4000");
 
 // Mock socket for demo purposes
 // const socket = {

@@ -104,5 +104,5 @@ setInterval(() => {
 }, 1000 / 30);
 
 server.listen(4000, () => {
-  console.log("Game server running on http://localhost:4000");
+  console.log("Game server running on 4000");
 });
